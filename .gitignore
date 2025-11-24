@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -22,3 +23,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+=======
+﻿node_modules/
+package-lock.json
+.env
+logs
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+>>>>>>> 992d017b29ba9ba98e2fdad05b6d374eb3223af2
